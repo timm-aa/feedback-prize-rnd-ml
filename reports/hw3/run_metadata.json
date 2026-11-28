@@ -1,0 +1,36 @@
+{
+  "started_utc": "2026-11-28T16:58:22.543993+00:00",
+  "python": "3.9.6 (default, Dec  2 2025, 07:27:58) \n[Clang 17.0.0 (clang-1700.6.3.2)]",
+  "platform": "macOS-15.7.3-arm64-arm-64bit",
+  "scikit_learn": "1.6.1",
+  "numpy": "2.0.2",
+  "pandas": "2.3.3",
+  "split_sha256": "6e1a5a1cac5b0abaa71e86b43a89f9f2a46e6ddba5f62c161e72d34ad6089a2d",
+  "same_split_as_hw2": true,
+  "split_warnings": [
+    "The least populated class in y has only 1 members, which is less than n_splits=3."
+  ],
+  "train_csv_sha256": "c671e35b73cd5d305d04f2de5212f80d3d9ba0a7dda28df2c3e42c3b7f882898",
+  "text_manifest_sha256": "f4941287726b4dad628c6d169fad584f7d47d8cf16304a239a64157c327894cf",
+  "frozen_hw2_config_sha256": "b49dab257997fe1671b60af7e0157fd37b0887ba2df0233fc3893370b5d242be",
+  "plan_sha256": "ed71e0e4378e96695c7ec963225bf011cb0c28e6aa17d1d67b12971597de287f",
+  "source_sha256": {
+    "src/__init__.py": "a8a8b1ed6e20a031b45b68417af4ce3173cbacd5e28322d72609a1ad4a2432d2",
+    "src/data.py": "10cf5b98406627a67d359d60235092dc482a3d1ae1f686451b65ae6edc3e9dca",
+    "src/evaluate.py": "17eb516d9673f79b2295698ac576caaf9ea0011d92fc6505b5152579166c0ad3",
+    "src/hw2_model.py": "5c996f354d4e16fba7f17ecf5c3ba7474457988ed7993a4d3e260ae96ef5dca1",
+    "src/hw2_predict.py": "b16476f443102d6436a936d1cde1d7297ad92842cc9efcf913330e08ac7c29f0",
+    "src/hw2_report.py": "d883b065084ea17c0b056f0b711a1719fff84304463dc6c59033363b1410e93d",
+    "src/hw2_train.py": "d511ea21084db82a1dba3dffc9224d7161723204fd279e0223feba16fb8a38a3",
+    "src/hw3_analyze.py": "3bdb2cdc5cc4871c73a71c03a13fcfcc2178ffd8fbb8611060206d4693231b68",
+    "src/hw3_diagnostics.py": "374e8f5cca7aa1e539178d60094ca82e7f43ba297f6cf91c784ab12168314b1e",
+    "src/metrics.py": "99e687427cea5eb5a0407abba169e74678ceedd4812fa02b60686eab3b77d070",
+    "src/model.py": "99dfc21a3742e2d452a1f619cc72ac68954de89093886a006c90077b50ce54b2",
+    "src/predict.py": "37723d651858d3665dfa5ace69815a8c5033a2aebbf36bde9467ae1ad6675557",
+    "src/report.py": "f3f53c025583bc98ea48777a45fec44ad2edd41f6afbb49036366421b899d2a9",
+    "src/train.py": "55e758aa87bf3e3068d5cfed47dc6578fd40d3b5bd96dc7999d4ace5f814aade"
+  },
+  "model_selection": "none; configuration frozen from HW2",
+  "finished_utc": "2026-11-28T17:03:51.084556+00:00",
+  "elapsed_seconds": 369.21818979200003
+}
