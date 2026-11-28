@@ -1,0 +1,16 @@
+{
+  "hw2_config": "configs/hw2.json",
+  "hw2_selected": "reports/hw2/selected_model.json",
+  "hw2_metrics": "reports/hw2/metrics.json",
+  "selected_experiment": "context_decoder",
+  "output_dir": "reports/hw3",
+  "artifacts_dir": "artifacts/hw3",
+  "train_fractions": [1.0, 0.5, 0.2],
+  "subset_seed": 2026,
+  "typo_rates": [0.05, 0.10],
+  "typo_seed": 1001,
+  "bootstrap_iterations": 1000,
+  "bootstrap_seed": 42,
+  "length_cutoffs": [250, 500, 800],
+  "long_candidate_threshold": 80
+}

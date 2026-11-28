@@ -1,0 +1,12 @@
+{
+  "typo05": {
+    "eligible_words": 2526035,
+    "changed_words": 126077,
+    "total_words": 6569098
+  },
+  "typo10": {
+    "eligible_words": 2526035,
+    "changed_words": 251963,
+    "total_words": 6569098
+  }
+}

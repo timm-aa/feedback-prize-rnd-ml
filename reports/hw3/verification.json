@@ -1,0 +1,21 @@
+{
+  "hw2_control_reproduced_exactly": true,
+  "hw2_oof_macro_f1": 0.4138021299467042,
+  "same_split_as_hw2": true,
+  "all_15594_essays_evaluated_oof": true,
+  "group_disjoint": true,
+  "nested_group_subsets": true,
+  "all_train_classes_present": true,
+  "noise_preserves_word_indices_and_candidates": true,
+  "diagnostic_matching_equals_primary_metric": true,
+  "real_error_categories": 5,
+  "fit_count": 9,
+  "validation_evaluations": 15,
+  "test_or_leaderboard_used": false,
+  "independent_recomputed_control_matches": true,
+  "class_and_slice_supports_match_full_validation": true,
+  "all_five_error_cards_verified": true,
+  "training_sources_unchanged": true,
+  "candidate_confusion_matches_hw2": true,
+  "unit_tests_passed": 22
+}

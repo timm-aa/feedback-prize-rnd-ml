@@ -1,0 +1,212 @@
+[
+  {
+    "case": "case_01",
+    "category": "wrong_class",
+    "title": "Неверный риторический тип",
+    "gold_class": "Position",
+    "gold_start": 0,
+    "gold_end_exclusive": 34,
+    "gold_words": 34,
+    "is_unmatched_gold": true,
+    "predictions": [
+      {
+        "class": "Lead",
+        "start": 0,
+        "end_exclusive": 21,
+        "words": 21,
+        "intersection_words": 21,
+        "overlap_gold": 0.6176470588235294,
+        "overlap_prediction": 1.0,
+        "is_unmatched_prediction": true
+      }
+    ],
+    "same_class_gold_spans_overlapped": 1,
+    "eligible_cases_in_oof": 20275,
+    "cause_hypothesis": "Позиция автора в начале эссе может восприниматься как вступление: относительная позиция и вводная лексика не устанавливают риторическую функцию однозначно.",
+    "overlapping_prediction_sequence": [
+      {
+        "class": "Lead",
+        "start": 0,
+        "end_exclusive": 21
+      },
+      {
+        "class": "Position",
+        "start": 21,
+        "end_exclusive": 34
+      }
+    ],
+    "observed_pattern": "Вместо gold Position предсказан Lead; оба overlap удовлетворяют порогу, но класс различается.",
+    "content_summary": "Автор упоминает версию о внеземном происхождении образования на Марсе, затем отвергает её и объясняет объект геологическими причинами. Авторская позиция расположена в начале эссе, где модель предсказала вступление."
+  },
+  {
+    "case": "case_02",
+    "category": "rare_role",
+    "title": "Пропущенный Rebuttal из-за другого типа",
+    "gold_class": "Rebuttal",
+    "gold_start": 134,
+    "gold_end_exclusive": 154,
+    "gold_words": 20,
+    "is_unmatched_gold": true,
+    "predictions": [
+      {
+        "class": "Evidence",
+        "start": 140,
+        "end_exclusive": 168,
+        "words": 28,
+        "intersection_words": 14,
+        "overlap_gold": 0.7,
+        "overlap_prediction": 0.5,
+        "is_unmatched_prediction": true
+      }
+    ],
+    "same_class_gold_spans_overlapped": 1,
+    "eligible_cases_in_oof": 1494,
+    "cause_hypothesis": "Ответ на возражение использует лексику несогласия и обоснования. Редкая роль и отсутствие явного моделирования связи с предыдущим аргументом могут приводить к путанице.",
+    "overlapping_prediction_sequence": [
+      {
+        "class": "Rebuttal",
+        "start": 134,
+        "end_exclusive": 140
+      },
+      {
+        "class": "Evidence",
+        "start": 140,
+        "end_exclusive": 168
+      }
+    ],
+    "observed_pattern": "Фрагмент ответа на возражение размечен Rebuttal, но пересекающийся prediction имеет другой тип; сигнал роли и последующее обоснование не выделены вместе.",
+    "content_summary": "Автор возражает утверждению, что NASA скрывает внеземную жизнь, и объясняет, почему такое открытие привлекло бы внимание к агентству. Ответ на возражение переходит в обоснование; модель выделила часть рассуждения как Evidence."
+  },
+  {
+    "case": "case_03",
+    "category": "fragmentation",
+    "title": "Дробление одного аргумента",
+    "gold_class": "Evidence",
+    "gold_start": 32,
+    "gold_end_exclusive": 168,
+    "gold_words": 136,
+    "is_unmatched_gold": true,
+    "predictions": [
+      {
+        "class": "Evidence",
+        "start": 128,
+        "end_exclusive": 184,
+        "words": 56,
+        "intersection_words": 40,
+        "overlap_gold": 0.29411764705882354,
+        "overlap_prediction": 0.7142857142857143,
+        "is_unmatched_prediction": true
+      },
+      {
+        "class": "Evidence",
+        "start": 72,
+        "end_exclusive": 105,
+        "words": 33,
+        "intersection_words": 33,
+        "overlap_gold": 0.2426470588235294,
+        "overlap_prediction": 1.0,
+        "is_unmatched_prediction": true
+      }
+    ],
+    "same_class_gold_spans_overlapped": 1,
+    "eligible_cases_in_oof": 4530,
+    "cause_hypothesis": "Для Evidence объединение разрешено, но внутри одного gold-фрагмента предсказаны другие типы (Claim, Lead), что прерывает цепочку. Возможная причина — локальная классификация разнородных предложений одного аргумента. Это не следствие запрета объединять короткие роли.",
+    "overlapping_prediction_sequence": [
+      {
+        "class": "Lead",
+        "start": 32,
+        "end_exclusive": 72
+      },
+      {
+        "class": "Evidence",
+        "start": 72,
+        "end_exclusive": 105
+      },
+      {
+        "class": "Claim",
+        "start": 105,
+        "end_exclusive": 128
+      },
+      {
+        "class": "Evidence",
+        "start": 128,
+        "end_exclusive": 184
+      }
+    ],
+    "observed_pattern": "Последовательность пересекающих gold предсказаний: Lead [32, 72), Evidence [72, 105), Claim [105, 128), Evidence [128, 184).",
+    "content_summary": "Большой аргумент об отказе от автомобилей объединяет описание привычек, статистику владения машинами и пример человека, использующего велосипед. Разнородные предложения одного gold-обоснования получили разные риторические типы."
+  },
+  {
+    "case": "case_04",
+    "category": "overmerge",
+    "title": "Избыточное объединение",
+    "gold_class": "Evidence",
+    "gold_start": 228,
+    "gold_end_exclusive": 289,
+    "gold_words": 61,
+    "is_unmatched_gold": true,
+    "predictions": [
+      {
+        "class": "Evidence",
+        "start": 184,
+        "end_exclusive": 314,
+        "words": 130,
+        "intersection_words": 61,
+        "overlap_gold": 1.0,
+        "overlap_prediction": 0.46923076923076923,
+        "is_unmatched_prediction": true
+      }
+    ],
+    "same_class_gold_spans_overlapped": 2,
+    "eligible_cases_in_oof": 3684,
+    "cause_hypothesis": "Для длинных ролей decoder объединяет соседние одинаковые типы внутри абзаца и может склеить несколько самостоятельных gold-фрагментов.",
+    "overlapping_prediction_sequence": [
+      {
+        "class": "Evidence",
+        "start": 184,
+        "end_exclusive": 314
+      }
+    ],
+    "observed_pattern": "Один несопоставленный prediction пересекает 2 отдельных gold-фрагмента того же класса; coverage prediction остаётся ниже 50%.",
+    "content_summary": "Фрагмент соединяет сведения о дорожном движении и смоге с рассуждением об экологическом вреде автомобилей. Предсказанная область Evidence шире выбранного gold-фрагмента и захватывает другое обоснование того же типа."
+  },
+  {
+    "case": "case_05",
+    "category": "boundary",
+    "title": "Недостаточное перекрытие границ",
+    "gold_class": "Evidence",
+    "gold_start": 154,
+    "gold_end_exclusive": 186,
+    "gold_words": 32,
+    "is_unmatched_gold": true,
+    "predictions": [
+      {
+        "class": "Evidence",
+        "start": 140,
+        "end_exclusive": 168,
+        "words": 28,
+        "intersection_words": 14,
+        "overlap_gold": 0.4375,
+        "overlap_prediction": 0.5,
+        "is_unmatched_prediction": true
+      }
+    ],
+    "same_class_gold_spans_overlapped": 1,
+    "eligible_cases_in_oof": 21977,
+    "cause_hypothesis": "Эвристические границы по пунктуации и абзацам могут не совпадать с границами риторического элемента. Правильного типа недостаточно для зачёта span.",
+    "overlapping_prediction_sequence": [
+      {
+        "class": "Evidence",
+        "start": 140,
+        "end_exclusive": 168
+      },
+      {
+        "class": "Claim",
+        "start": 168,
+        "end_exclusive": 186
+      }
+    ],
+    "observed_pattern": "Класс совпадает, но один из двух overlap ниже 50%; эта пара не проходит правило matching.",
+    "content_summary": "Автор рассуждает о выгоде обнаружения внеземной жизни для финансирования NASA и отсутствии мотива скрывать открытие. Роль обоснования предсказана правильно, но область смещена к предыдущей части аргумента."
+  }
+]
